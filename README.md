@@ -46,7 +46,7 @@ Taskr separates application state management, API communication, and navigation 
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/AyaHammad/taskr.git
 ```
 
 Navigate to the project directory:
